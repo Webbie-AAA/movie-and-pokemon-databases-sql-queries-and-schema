@@ -1,0 +1,1 @@
+-- Any custom update statements for the pokemon table
